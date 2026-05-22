@@ -1,0 +1,6 @@
+{
+  "name": "HiBro",
+  "description": "A futuristic minimalistic companion with interactive chats, hardware workbench, and delightful home assistant widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
